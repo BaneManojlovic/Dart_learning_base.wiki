@@ -23,3 +23,7 @@ https://github.com/OpenSphereSoftware/FlutterMadeEasy_ZeroToMastery
 ## Udemy course for learning Dart & Flutter - that I have been taking for the most of the time:
 
 https://www.udemy.com/course/flutter-made-easy-zero-to-mastery/
+
+## Jos jedan web site za ucenje Dart-a - rezervni materijal:
+
+https://dart-tutorial.com/introduction-and-basics/
