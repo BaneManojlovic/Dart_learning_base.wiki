@@ -16,6 +16,10 @@ https://dartpad.dev/
 
 https://docs.flutter.dev/reference/learning-resources
 
+## Link do ZeroToMastery repo-a sa primerima za Dart i Flutter:
+
+https://github.com/OpenSphereSoftware/FlutterMadeEasy_ZeroToMastery
+
 ## Udemy course for learning Dart & Flutter - that I have been taking for the most of the time:
 
 https://www.udemy.com/course/flutter-made-easy-zero-to-mastery/
